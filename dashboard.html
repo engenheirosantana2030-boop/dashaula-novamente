@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horizonte Comercial · Painel de Indicadores</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<div class="bg"><span></span><span></span><span></span><span></span></div>
+
+<input class="tabs-in" type="radio" name="tab" id="t1" checked>
+<input class="tabs-in" type="radio" name="tab" id="t2">
+<input class="tabs-in" type="radio" name="tab" id="t3">
+<input class="tabs-in" type="radio" name="tab" id="t4">
+<input class="tabs-in" type="radio" name="tab" id="t5">
+<input class="tabs-in" type="radio" name="tab" id="t6">
+
+<div class="wrap">
+<header>
+  <div class="brand">
+    <div class="logo">📊</div>
+    <div><h1>Horizonte Comercial · Painel de Indicadores</h1>
+    <p>Laboratório Excel + IA · dados fictícios · jan a set/2026</p></div>
+  </div>
+  <div class="pill"><i></i>Base limpa: duplicidade removida e grafias padronizadas</div>
+</header>
+
+<nav class="tabs">
+  <label for="t1">✨ Visão geral</label>
+  <label for="t2">💰 Vendas</label>
+  <label for="t3">🎯 Metas</label>
+  <label for="t4">📦 Estoque</label>
+  <label for="t5">🎧 Atendimento</label>
+  <label for="t6">🧹 Qualidade dos dados</label>
+</nav>
+
+<!-- ============ VISÃO GERAL ============ -->
+<section class="panel" id="p1">
+  <div class="kpis"><div class="kpi" style="--c:#7c5cff;--d:0s">
+  <div class="kpi-ic">💰</div>
+  <div class="kpi-l">Receita fechada</div>
+  <div class="kpi-v">R$ <span class="cnt" style="--to:150"></span> mil</div>
+  <div class="kpi-s">R$ 149.990 em 39 vendas</div>
+</div><div class="kpi" style="--c:#ff4fa3;--d:0.08s">
+  <div class="kpi-ic">🧾</div>
+  <div class="kpi-l">Vendas fechadas</div>
+  <div class="kpi-v"><span class="cnt" style="--to:39"></span></div>
+  <div class="kpi-s">de 59 negócios únicos</div>
+</div><div class="kpi" style="--c:#ffb020;--d:0.16s">
+  <div class="kpi-ic">🎯</div>
+  <div class="kpi-l">Ticket médio</div>
+  <div class="kpi-v">R$ <span class="cnt" style="--to:3846"></span></div>
+  <div class="kpi-s">R$ 3.845,90 por venda</div>
+</div><div class="kpi" style="--c:#ff6b4a;--d:0.24s">
+  <div class="kpi-ic">📈</div>
+  <div class="kpi-l">Atingimento da meta</div>
+  <div class="kpi-v"><span class="cnt" style="--to:13"></span>%</div>
+  <div class="kpi-s">R$ 149.990 de R$ 1.118.000</div>
+</div><div class="kpi" style="--c:#19d3c5;--d:0.32s">
+  <div class="kpi-ic">📦</div>
+  <div class="kpi-l">Itens abaixo do mínimo</div>
+  <div class="kpi-v"><span class="cnt" style="--to:8"></span> de 12</div>
+  <div class="kpi-s">Reposição: R$ 17.315</div>
+</div><div class="kpi" style="--c:#3fa9ff;--d:0.4s">
+  <div class="kpi-ic">🎧</div>
+  <div class="kpi-l">Chamados pendentes</div>
+  <div class="kpi-v"><span class="cnt" style="--to:15"></span> de 45</div>
+  <div class="kpi-s">14 em andamento</div>
+</div></div>
+  <div class="grid">
+    <div class="card s8" style="--c:#ff4fa3">
+      <h2><span class="dot"></span>Meta × vendas fechadas por mês</h2>
+      <div class="sub">Passe o mouse nas colunas para ver valores e % de atingimento</div>
+      <div class="colchart"><div class="col" style="--d:0.00s">
+  <div class="col-bars" style="height:200px">
+    <span class="cb meta" style="--h:97.9%"></span>
+    <span class="cb real" style="--h:1.7%"></span>
+    <b class="tip">Jan<br>Meta R$ 139.000<br>Real R$ 2.480<br><em>1,8% da meta</em></b>
+  </div><span class="col-l">Jan</span></div>
+<div class="col" style="--d:0.07s">
+  <div class="col-bars" style="height:200px">
+    <span class="cb meta" style="--h:85.9%"></span>
+    <span class="cb real" style="--h:11.8%"></span>
+    <b class="tip">Fev<br>Meta R$ 122.000<br>Real R$ 16.800<br><em>13,8% da meta</em></b>
+  </div><span class="col-l">Fev</span></div>
+<div class="col" style="--d:0.14s">
+  <div class="col-bars" style="height:200px">
+    <span class="cb meta" style="--h:100.0%"></span>
+    <span class="cb real" style="--h:9.9%"></span>
+    <b class="tip">Mar<br>Meta R$ 142.000<br>Real R$ 14.070<br><em>9,9% da meta</em></b>
+  </div><span class="col-l">Mar</span></div>
+<div class="col" style="--d:0.21s">
+  <div class="col-bars" style="height:200px">
+    <span class="cb meta" style="--h:93.0%"></span>
+    <span class="cb real" style="--h:0.4%"></span>
+    <b class="tip">Abr<br>Meta R$ 132.000<br>Real R$ 560<br><em>0,4% da meta</em></b>
+  </div><span class="col-l">Abr</span></div>
+<div class="col" style="--d:0.28s">
+  <div class="col-bars" style="height:200px">
+    <span class="cb meta" style="--h:85.9%"></span>
+    <span class="cb real" style="--h:35.4%"></span>
+    <b class="tip">Mai<br>Meta R$ 122.000<br>Real R$ 50.240<br><em>41,2% da meta</em></b>
+  </div><span class="col-l">Mai</span></div>
+<div class="col" style="--d:0.35s">
+  <div class="col-bars" style="height:200px">
+    <span class="cb meta" style="--h:83.1%"></span>
+    <span class="cb real" style="--h:8.4%"></span>
+    <b class="tip">Jun<br>Meta R$ 118.000<br>Real R$ 11.930<br><em>10,1% da meta</em></b>
+  </div><span class="col-l">Jun</span></div>
+<div class="col" style="--d:0.42s">
+  <div class="col-bars" style="height:200px">
+    <span class="cb meta" style="--h:88.0%"></span>
+    <span class="cb real" style="--h:22.4%"></span>
+    <b class="tip">Jul<br>Meta R$ 125.000<br>Real R$ 31.850<br><em>25,5% da meta</em></b>
+  </div><span class="col-l">Jul</span></div>
+<div class="col" style="--d:0.49s">
+  <div class="col-bars" style="height:200px">
+    <span class="cb meta" style="--h:76.8%"></span>
+    <span class="cb real" style="--h:4.7%"></span>
+    <b class="tip">Ago<br>Meta R$ 109.000<br>Real R$ 6.650<br><em>6,1% da meta</em></b>
+  </div><span class="col-l">Ago</span></div>
+<div class="col" style="--d:0.56s">
+  <div class="col-bars" style="height:200px">
+    <span class="cb meta" style="--h:76.8%"></span>
+    <span class="cb real" style="--h:10.9%"></span>
+    <b class="tip">Set<br>Meta R$ 109.000<br>Real R$ 15.410<br><em>14,1% da meta</em></b>
+  </div><span class="col-l">Set</span></div></div>
+      <div class="legend-row"><span><i style="background:repeating-linear-gradient(45deg,rgba(255,255,255,.4) 0 3px,rgba(255,255,255,.1) 3px 6px)"></i>Meta somada da equipe</span><span><i style="background:linear-gradient(#ff4fa3,#7c5cff)"></i>Vendas fechadas</span></div>
+    </div>
+    <div class="card s4" style="--c:#19d3c5">
+      <h2><span class="dot"></span>Status dos negócios</h2>
+      <div class="sub">Quantidade de negócios únicos na base</div>
+      <div class="donut-wrap"><div class="donut" style="--g:conic-gradient(#19d3c5 0.0deg 237.2deg, transparent 237.2deg 238.0deg, #3fa9ff 238.0deg 279.9deg, transparent 279.9deg 280.7deg, #ffb020 280.7deg 322.6deg, transparent 322.6deg 323.4deg, #ff4fa3 323.4deg 359.2deg, transparent 359.2deg 360.0deg)">
+  <div class="donut-h"><b>59</b><span>negócios</span></div></div>
+  <ul class="leg"><li style="--c:#19d3c5"><i></i>Fechado<b>66%</b></li><li style="--c:#3fa9ff"><i></i>Aberto<b>12%</b></li><li style="--c:#ffb020"><i></i>Em negociação<b>12%</b></li><li style="--c:#ff4fa3"><i></i>Perdido<b>10%</b></li></ul></div>
+    </div>
+    <div class="card s12" style="--c:#ffb020">
+      <h2><span class="dot"></span>O que os números dizem</h2>
+      <div class="sub">Leitura rápida dos indicadores</div>
+      <div class="ins">
+        <div class="in" style="--c:#ff6b4a;--d:.1s"><b>Meta muito acima da realidade</b>A equipe fechou R$ 149.990, apenas 13,4% da meta acumulada. Só a Lia bateu a meta em um mês (maio). Vale rever a forma de definir as metas.</div>
+        <div class="in" style="--c:#7c5cff;--d:.2s"><b>Notebook e Nordeste puxam a receita</b>O Notebook Pro sozinho responde por metade do faturamento, e o Nordeste é a região que mais vende. O Sudeste aparece por último.</div>
+        <div class="in" style="--c:#19d3c5;--d:.3s"><b>Dinheiro ainda na mesa</b>R$ 68.190 estão em aberto ou em negociação. Converter esse valor aumentaria a receita em cerca de 45%.</div>
+        <div class="in" style="--c:#ff4fa3;--d:.4s"><b>Estoque em risco</b>8 de 12 itens estão abaixo do mínimo, incluindo o Notebook Pro e a Cadeira Ergo, os mais vendidos. A reposição custa R$ 17.315.</div>
+        <div class="in" style="--c:#ffb020;--d:.5s"><b>Satisfação mediana</b>A nota média é 3,11 de 5. O chat e os assuntos de entrega têm as piores notas.</div>
+        <div class="in" style="--c:#3fa9ff;--d:.6s"><b>Fila de atendimento</b>Dois em cada três chamados ainda não foram resolvidos, e 7 chamados estão sem nota de satisfação.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VENDAS ============ -->
+<section class="panel" id="p2">
+  <div class="grid">
+    <div class="card s6" style="--c:#7c5cff"><h2><span class="dot"></span>Receita por região</h2><div class="sub">Somente vendas fechadas</div><div class="hb" style="--w:100.0%;--c:#7c5cff;--d:0.10s">
+  <span class="hb-k">Nordeste</span><span class="hb-t"><i></i><b class="tip">R$ 62,3 mil</b></span><span class="hb-v">R$ 62,3 mil</span></div>
+<div class="hb" style="--w:62.6%;--c:#ff4fa3;--d:0.18s">
+  <span class="hb-k">Sul</span><span class="hb-t"><i></i><b class="tip">R$ 39,0 mil</b></span><span class="hb-v">R$ 39,0 mil</span></div>
+<div class="hb" style="--w:40.1%;--c:#ffb020;--d:0.26s">
+  <span class="hb-k">Centro-Oeste</span><span class="hb-t"><i></i><b class="tip">R$ 25,0 mil</b></span><span class="hb-v">R$ 25,0 mil</span></div>
+<div class="hb" style="--w:27.6%;--c:#19d3c5;--d:0.34s">
+  <span class="hb-k">Norte</span><span class="hb-t"><i></i><b class="tip">R$ 17,2 mil</b></span><span class="hb-v">R$ 17,2 mil</span></div>
+<div class="hb" style="--w:10.6%;--c:#3fa9ff;--d:0.42s">
+  <span class="hb-k">Sudeste</span><span class="hb-t"><i></i><b class="tip">R$ 6,6 mil</b></span><span class="hb-v">R$ 6,6 mil</span></div></div>
+    <div class="card s6" style="--c:#ff4fa3"><h2><span class="dot"></span>Receita por produto</h2><div class="sub">Somente vendas fechadas</div><div class="hb" style="--w:100.0%;--c:#ff4fa3;--d:0.10s">
+  <span class="hb-k">Notebook Pro</span><span class="hb-t"><i></i><b class="tip">R$ 75,6 mil</b></span><span class="hb-v">R$ 75,6 mil</span></div>
+<div class="hb" style="--w:59.5%;--c:#7c5cff;--d:0.18s">
+  <span class="hb-k">Cadeira Ergo</span><span class="hb-t"><i></i><b class="tip">R$ 45,0 mil</b></span><span class="hb-v">R$ 45,0 mil</span></div>
+<div class="hb" style="--w:23.9%;--c:#3fa9ff;--d:0.26s">
+  <span class="hb-k">Monitor 24</span><span class="hb-t"><i></i><b class="tip">R$ 18,1 mil</b></span><span class="hb-v">R$ 18,1 mil</span></div>
+<div class="hb" style="--w:5.9%;--c:#19d3c5;--d:0.34s">
+  <span class="hb-k">Teclado Mecânico</span><span class="hb-t"><i></i><b class="tip">R$ 4,5 mil</b></span><span class="hb-v">R$ 4,5 mil</span></div>
+<div class="hb" style="--w:5.9%;--c:#ffb020;--d:0.42s">
+  <span class="hb-k">Webcam HD</span><span class="hb-t"><i></i><b class="tip">R$ 4,5 mil</b></span><span class="hb-v">R$ 4,5 mil</span></div>
+<div class="hb" style="--w:3.1%;--c:#ff6b4a;--d:0.50s">
+  <span class="hb-k">Mouse sem fio</span><span class="hb-t"><i></i><b class="tip">R$ 2,4 mil</b></span><span class="hb-v">R$ 2,4 mil</span></div></div>
+    <div class="card s5" style="--c:#ffb020"><h2><span class="dot"></span>Mix por categoria</h2><div class="sub">Participação na receita fechada</div><div class="donut-wrap"><div class="donut" style="--g:conic-gradient(#7c5cff 0.0deg 224.0deg, transparent 224.0deg 224.8deg, #ff4fa3 224.8deg 332.0deg, transparent 332.0deg 332.8deg, #ffb020 332.8deg 359.2deg, transparent 359.2deg 360.0deg)">
+  <div class="donut-h"><b>150,0 mil</b><span>fechado</span></div></div>
+  <ul class="leg"><li style="--c:#7c5cff"><i></i>Informática<b>62%</b></li><li style="--c:#ff4fa3"><i></i>Mobiliário<b>30%</b></li><li style="--c:#ffb020"><i></i>Acessórios<b>8%</b></li></ul></div></div>
+    <div class="card s7" style="--c:#19d3c5"><h2><span class="dot"></span>Funil comercial (valor)</h2><div class="sub">Pipeline total de R$ 231.610 nos 59 negócios únicos</div><div class="fun" style="--w:64.8%;--c:#19d3c5;--d:0.0s"><span>Fechado</span><b>R$ 149.990</b><small>39 negócios</small></div><div class="fun" style="--w:20.2%;--c:#3fa9ff;--d:0.12s"><span>Aberto</span><b>R$ 46.840</b><small>7 negócios</small></div><div class="fun" style="--w:9.2%;--c:#ffb020;--d:0.24s"><span>Em negociação</span><b>R$ 21.350</b><small>7 negócios</small></div><div class="fun" style="--w:5.8%;--c:#ff4fa3;--d:0.36s"><span>Perdido</span><b>R$ 13.430</b><small>6 negócios</small></div></div>
+    <div class="card s12" style="--c:#3fa9ff"><h2><span class="dot"></span>Receita fechada por vendedor</h2><div class="sub">Ticket médio geral: R$ 3.845,90 · comissão de 3% sobre vendas fechadas: R$ 4.499,70</div><div class="hb" style="--w:100.0%;--c:#19d3c5;--d:0.10s">
+  <span class="hb-k">Lia</span><span class="hb-t"><i></i><b class="tip">R$ 65,6 mil</b></span><span class="hb-v">R$ 65,6 mil</span></div>
+<div class="hb" style="--w:45.4%;--c:#3fa9ff;--d:0.18s">
+  <span class="hb-k">Ana</span><span class="hb-t"><i></i><b class="tip">R$ 29,8 mil</b></span><span class="hb-v">R$ 29,8 mil</span></div>
+<div class="hb" style="--w:41.9%;--c:#7c5cff;--d:0.26s">
+  <span class="hb-k">Marina</span><span class="hb-t"><i></i><b class="tip">R$ 27,5 mil</b></span><span class="hb-v">R$ 27,5 mil</span></div>
+<div class="hb" style="--w:24.6%;--c:#ff4fa3;--d:0.34s">
+  <span class="hb-k">Rui</span><span class="hb-t"><i></i><b class="tip">R$ 16,1 mil</b></span><span class="hb-v">R$ 16,1 mil</span></div>
+<div class="hb" style="--w:16.9%;--c:#ffb020;--d:0.42s">
+  <span class="hb-k">Carlos</span><span class="hb-t"><i></i><b class="tip">R$ 11,1 mil</b></span><span class="hb-v">R$ 11,1 mil</span></div></div>
+  </div>
+</section>
+
+<!-- ============ METAS ============ -->
+<section class="panel" id="p3">
+  <div class="grid">
+    <div class="card s12" style="--c:#7c5cff">
+      <h2><span class="dot"></span>Desempenho individual</h2>
+      <div class="sub">Clique em um vendedor. Colunas em verde indicam um mês com meta batida.</div>
+      <input class="vd-in" type="radio" name="vd" id="vd-Lia" checked><input class="vd-in" type="radio" name="vd" id="vd-Ana"><input class="vd-in" type="radio" name="vd" id="vd-Marina"><input class="vd-in" type="radio" name="vd" id="vd-Rui"><input class="vd-in" type="radio" name="vd" id="vd-Carlos">
+      <div class="chips"><label for="vd-Lia" class="chip" style="--c:#19d3c5">Lia</label><label for="vd-Ana" class="chip" style="--c:#3fa9ff">Ana</label><label for="vd-Marina" class="chip" style="--c:#7c5cff">Marina</label><label for="vd-Rui" class="chip" style="--c:#ff4fa3">Rui</label><label for="vd-Carlos" class="chip" style="--c:#ffb020">Carlos</label></div>
+      <div class="vp" id="vp-Lia" style="--c:#19d3c5">
+  <div class="vp-head">
+    <div class="ring" style="--p:27.7"><b>27,7%</b><span>da meta</span></div>
+    <div class="vp-stats">
+      <h3>Lia</h3>
+      <p><span>Meta acumulada (jan–set)</span><b>R$ 237.000</b></p>
+      <p><span>Vendas fechadas</span><b>R$ 65.560</b></p>
+      <p><span>Melhor mês</span><b>Mai · R$ 35.040</b></p>
+      <p><span>Meses com meta batida</span><b>Mai</b></p>
+    </div>
+  </div>
+  <div class="colchart small"><div class="col" style="--d:0.00s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:99.9%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Jan<br>Meta R$ 35.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Jan</span></div>
+<div class="col" style="--d:0.07s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:51.4%"></span>
+    <span class="cb real" style="--h:36.0%"></span>
+    <b class="tip">Fev<br>Meta R$ 18.000<br>Real R$ 12.600<br><em>70,0% da meta</em></b>
+  </div><span class="col-l">Fev</span></div>
+<div class="col" style="--d:0.14s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:62.8%"></span>
+    <span class="cb real" style="--h:21.4%"></span>
+    <b class="tip">Mar<br>Meta R$ 22.000<br>Real R$ 7.500<br><em>34,1% da meta</em></b>
+  </div><span class="col-l">Mar</span></div>
+<div class="col" style="--d:0.21s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:62.8%"></span>
+    <span class="cb real" style="--h:0.8%"></span>
+    <b class="tip">Abr<br>Meta R$ 22.000<br>Real R$ 280<br><em>1,3% da meta</em></b>
+  </div><span class="col-l">Abr</span></div>
+<div class="col" style="--d:0.28s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:85.6%"></span>
+    <span class="cb real hit" style="--h:100.0%"></span>
+    <b class="tip">Mai<br>Meta R$ 30.000<br>Real R$ 35.040<br><em>116,8% da meta</em></b>
+  </div><span class="col-l">Mai</span></div>
+<div class="col" style="--d:0.35s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:85.6%"></span>
+    <span class="cb real" style="--h:1.8%"></span>
+    <b class="tip">Jun<br>Meta R$ 30.000<br>Real R$ 640<br><em>2,1% da meta</em></b>
+  </div><span class="col-l">Jun</span></div>
+<div class="col" style="--d:0.42s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:71.3%"></span>
+    <span class="cb real" style="--h:16.3%"></span>
+    <b class="tip">Jul<br>Meta R$ 25.000<br>Real R$ 5.700<br><em>22,8% da meta</em></b>
+  </div><span class="col-l">Jul</span></div>
+<div class="col" style="--d:0.49s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:71.3%"></span>
+    <span class="cb real" style="--h:8.1%"></span>
+    <b class="tip">Ago<br>Meta R$ 25.000<br>Real R$ 2.850<br><em>11,4% da meta</em></b>
+  </div><span class="col-l">Ago</span></div>
+<div class="col" style="--d:0.56s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:85.6%"></span>
+    <span class="cb real" style="--h:2.7%"></span>
+    <b class="tip">Set<br>Meta R$ 30.000<br>Real R$ 950<br><em>3,2% da meta</em></b>
+  </div><span class="col-l">Set</span></div></div>
+</div><div class="vp" id="vp-Ana" style="--c:#3fa9ff">
+  <div class="vp-head">
+    <div class="ring" style="--p:13.4"><b>13,4%</b><span>da meta</span></div>
+    <div class="vp-stats">
+      <h3>Ana</h3>
+      <p><span>Meta acumulada (jan–set)</span><b>R$ 222.000</b></p>
+      <p><span>Vendas fechadas</span><b>R$ 29.750</b></p>
+      <p><span>Melhor mês</span><b>Jul · R$ 21.000</b></p>
+      <p><span>Meses com meta batida</span><b>nenhum</b></p>
+    </div>
+  </div>
+  <div class="colchart small"><div class="col" style="--d:0.00s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:73.3%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Jan<br>Meta R$ 22.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Jan</span></div>
+<div class="col" style="--d:0.07s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:100.0%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Fev<br>Meta R$ 30.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Fev</span></div>
+<div class="col" style="--d:0.14s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:100.0%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Mar<br>Meta R$ 30.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Mar</span></div>
+<div class="col" style="--d:0.21s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:100.0%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Abr<br>Meta R$ 30.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Abr</span></div>
+<div class="col" style="--d:0.28s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:73.3%"></span>
+    <span class="cb real" style="--h:12.5%"></span>
+    <b class="tip">Mai<br>Meta R$ 22.000<br>Real R$ 3.750<br><em>17,0% da meta</em></b>
+  </div><span class="col-l">Mai</span></div>
+<div class="col" style="--d:0.35s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:60.0%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Jun<br>Meta R$ 18.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Jun</span></div>
+<div class="col" style="--d:0.42s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:100.0%"></span>
+    <span class="cb real" style="--h:70.0%"></span>
+    <b class="tip">Jul<br>Meta R$ 30.000<br>Real R$ 21.000<br><em>70,0% da meta</em></b>
+  </div><span class="col-l">Jul</span></div>
+<div class="col" style="--d:0.49s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:73.3%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Ago<br>Meta R$ 22.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Ago</span></div>
+<div class="col" style="--d:0.56s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:60.0%"></span>
+    <span class="cb real" style="--h:16.7%"></span>
+    <b class="tip">Set<br>Meta R$ 18.000<br>Real R$ 5.000<br><em>27,8% da meta</em></b>
+  </div><span class="col-l">Set</span></div></div>
+</div><div class="vp" id="vp-Marina" style="--c:#7c5cff">
+  <div class="vp-head">
+    <div class="ring" style="--p:12.1"><b>12,1%</b><span>da meta</span></div>
+    <div class="vp-stats">
+      <h3>Marina</h3>
+      <p><span>Meta acumulada (jan–set)</span><b>R$ 227.000</b></p>
+      <p><span>Vendas fechadas</span><b>R$ 27.470</b></p>
+      <p><span>Melhor mês</span><b>Set · R$ 8.900</b></p>
+      <p><span>Meses com meta batida</span><b>nenhum</b></p>
+    </div>
+  </div>
+  <div class="colchart small"><div class="col" style="--d:0.00s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:100.0%"></span>
+    <span class="cb real" style="--h:7.1%"></span>
+    <b class="tip">Jan<br>Meta R$ 35.000<br>Real R$ 2.480<br><em>7,1% da meta</em></b>
+  </div><span class="col-l">Jan</span></div>
+<div class="col" style="--d:0.07s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:62.9%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Fev<br>Meta R$ 22.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Fev</span></div>
+<div class="col" style="--d:0.14s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:85.7%"></span>
+    <span class="cb real" style="--h:18.8%"></span>
+    <b class="tip">Mar<br>Meta R$ 30.000<br>Real R$ 6.570<br><em>21,9% da meta</em></b>
+  </div><span class="col-l">Mar</span></div>
+<div class="col" style="--d:0.21s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:85.7%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Abr<br>Meta R$ 30.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Abr</span></div>
+<div class="col" style="--d:0.28s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:85.7%"></span>
+    <span class="cb real" style="--h:12.0%"></span>
+    <b class="tip">Mai<br>Meta R$ 30.000<br>Real R$ 4.200<br><em>14,0% da meta</em></b>
+  </div><span class="col-l">Mai</span></div>
+<div class="col" style="--d:0.35s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:62.9%"></span>
+    <span class="cb real" style="--h:4.3%"></span>
+    <b class="tip">Jun<br>Meta R$ 22.000<br>Real R$ 1.520<br><em>6,9% da meta</em></b>
+  </div><span class="col-l">Jun</span></div>
+<div class="col" style="--d:0.42s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:62.9%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Jul<br>Meta R$ 22.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Jul</span></div>
+<div class="col" style="--d:0.49s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:51.4%"></span>
+    <span class="cb real" style="--h:10.9%"></span>
+    <b class="tip">Ago<br>Meta R$ 18.000<br>Real R$ 3.800<br><em>21,1% da meta</em></b>
+  </div><span class="col-l">Ago</span></div>
+<div class="col" style="--d:0.56s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:51.4%"></span>
+    <span class="cb real" style="--h:25.4%"></span>
+    <b class="tip">Set<br>Meta R$ 18.000<br>Real R$ 8.900<br><em>49,4% da meta</em></b>
+  </div><span class="col-l">Set</span></div></div>
+</div><div class="vp" id="vp-Rui" style="--c:#ff4fa3">
+  <div class="vp-head">
+    <div class="ring" style="--p:7.1"><b>7,1%</b><span>da meta</span></div>
+    <div class="vp-stats">
+      <h3>Rui</h3>
+      <p><span>Meta acumulada (jan–set)</span><b>R$ 227.000</b></p>
+      <p><span>Vendas fechadas</span><b>R$ 16.150</b></p>
+      <p><span>Melhor mês</span><b>Jun · R$ 9.450</b></p>
+      <p><span>Meses com meta batida</span><b>nenhum</b></p>
+    </div>
+  </div>
+  <div class="colchart small"><div class="col" style="--d:0.00s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:83.3%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Jan<br>Meta R$ 25.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Jan</span></div>
+<div class="col" style="--d:0.07s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:100.0%"></span>
+    <span class="cb real" style="--h:14.0%"></span>
+    <b class="tip">Fev<br>Meta R$ 30.000<br>Real R$ 4.200<br><em>14,0% da meta</em></b>
+  </div><span class="col-l">Fev</span></div>
+<div class="col" style="--d:0.14s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:100.0%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Mar<br>Meta R$ 30.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Mar</span></div>
+<div class="col" style="--d:0.21s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:83.3%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Abr<br>Meta R$ 25.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Abr</span></div>
+<div class="col" style="--d:0.28s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:73.3%"></span>
+    <span class="cb real" style="--h:8.3%"></span>
+    <b class="tip">Mai<br>Meta R$ 22.000<br>Real R$ 2.500<br><em>11,4% da meta</em></b>
+  </div><span class="col-l">Mai</span></div>
+<div class="col" style="--d:0.35s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:100.0%"></span>
+    <span class="cb real" style="--h:31.5%"></span>
+    <b class="tip">Jun<br>Meta R$ 30.000<br>Real R$ 9.450<br><em>31,5% da meta</em></b>
+  </div><span class="col-l">Jun</span></div>
+<div class="col" style="--d:0.42s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:60.0%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Jul<br>Meta R$ 18.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Jul</span></div>
+<div class="col" style="--d:0.49s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:73.3%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Ago<br>Meta R$ 22.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Ago</span></div>
+<div class="col" style="--d:0.56s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:83.3%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Set<br>Meta R$ 25.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Set</span></div></div>
+</div><div class="vp" id="vp-Carlos" style="--c:#ffb020">
+  <div class="vp-head">
+    <div class="ring" style="--p:5.4"><b>5,4%</b><span>da meta</span></div>
+    <div class="vp-stats">
+      <h3>Carlos</h3>
+      <p><span>Meta acumulada (jan–set)</span><b>R$ 205.000</b></p>
+      <p><span>Vendas fechadas</span><b>R$ 11.060</b></p>
+      <p><span>Melhor mês</span><b>Jul · R$ 5.150</b></p>
+      <p><span>Meses com meta batida</span><b>nenhum</b></p>
+    </div>
+  </div>
+  <div class="colchart small"><div class="col" style="--d:0.00s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:73.3%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Jan<br>Meta R$ 22.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Jan</span></div>
+<div class="col" style="--d:0.07s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:73.3%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Fev<br>Meta R$ 22.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Fev</span></div>
+<div class="col" style="--d:0.14s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:100.0%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Mar<br>Meta R$ 30.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Mar</span></div>
+<div class="col" style="--d:0.21s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:83.3%"></span>
+    <span class="cb real" style="--h:0.9%"></span>
+    <b class="tip">Abr<br>Meta R$ 25.000<br>Real R$ 280<br><em>1,1% da meta</em></b>
+  </div><span class="col-l">Abr</span></div>
+<div class="col" style="--d:0.28s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:60.0%"></span>
+    <span class="cb real" style="--h:15.8%"></span>
+    <b class="tip">Mai<br>Meta R$ 18.000<br>Real R$ 4.750<br><em>26,4% da meta</em></b>
+  </div><span class="col-l">Mai</span></div>
+<div class="col" style="--d:0.35s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:60.0%"></span>
+    <span class="cb real" style="--h:1.1%"></span>
+    <b class="tip">Jun<br>Meta R$ 18.000<br>Real R$ 320<br><em>1,8% da meta</em></b>
+  </div><span class="col-l">Jun</span></div>
+<div class="col" style="--d:0.42s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:100.0%"></span>
+    <span class="cb real" style="--h:17.2%"></span>
+    <b class="tip">Jul<br>Meta R$ 30.000<br>Real R$ 5.150<br><em>17,2% da meta</em></b>
+  </div><span class="col-l">Jul</span></div>
+<div class="col" style="--d:0.49s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:73.3%"></span>
+    <span class="cb real" style="--h:0.0%"></span>
+    <b class="tip">Ago<br>Meta R$ 22.000<br>Real R$ 0<br><em>0,0% da meta</em></b>
+  </div><span class="col-l">Ago</span></div>
+<div class="col" style="--d:0.56s">
+  <div class="col-bars" style="height:160px">
+    <span class="cb meta" style="--h:60.0%"></span>
+    <span class="cb real" style="--h:1.9%"></span>
+    <b class="tip">Set<br>Meta R$ 18.000<br>Real R$ 560<br><em>3,1% da meta</em></b>
+  </div><span class="col-l">Set</span></div></div>
+</div>
+    </div>
+    <div class="card s12" style="--c:#ff4fa3">
+      <h2><span class="dot"></span>Ranking de atingimento (jan–set)</h2>
+      <div class="sub">Vendas fechadas ÷ meta acumulada de cada vendedor</div>
+      <table><thead><tr><th>Vendedor</th><th>Meta</th><th>Realizado</th><th>Atingimento</th></tr></thead><tbody><tr style="--d:0.0s"><td><span class="pos">1</span>Lia</td><td>R$ 237.000</td><td>R$ 65.560</td>
+<td><div class="att"><div class="mini" style="--w:27.7%;--c:#19d3c5"><i></i></div><b>27,7%</b></div></td></tr><tr style="--d:0.08s"><td><span class="pos">2</span>Ana</td><td>R$ 222.000</td><td>R$ 29.750</td>
+<td><div class="att"><div class="mini" style="--w:13.4%;--c:#3fa9ff"><i></i></div><b>13,4%</b></div></td></tr><tr style="--d:0.16s"><td><span class="pos">3</span>Marina</td><td>R$ 227.000</td><td>R$ 27.470</td>
+<td><div class="att"><div class="mini" style="--w:12.1%;--c:#7c5cff"><i></i></div><b>12,1%</b></div></td></tr><tr style="--d:0.24s"><td><span class="pos">4</span>Rui</td><td>R$ 227.000</td><td>R$ 16.150</td>
+<td><div class="att"><div class="mini" style="--w:7.1%;--c:#ff4fa3"><i></i></div><b>7,1%</b></div></td></tr><tr style="--d:0.32s"><td><span class="pos">5</span>Carlos</td><td>R$ 205.000</td><td>R$ 11.060</td>
+<td><div class="att"><div class="mini" style="--w:5.4%;--c:#ffb020"><i></i></div><b>5,4%</b></div></td></tr></tbody></table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ESTOQUE ============ -->
+<section class="panel" id="p4">
+  <div class="grid">
+    <div class="card s8" style="--c:#19d3c5">
+      <h2><span class="dot"></span>Saldo × estoque mínimo</h2>
+      <div class="sub">A linha branca marca o mínimo. Os itens estão ordenados do mais crítico para o mais tranquilo.</div>
+      <div class="st-row crit" style="--d:0.00s">
+  <div class="st-n"><b>Microfone USB</b><small>P012 · Som & Cia</small></div>
+  <div class="st-bar"><i style="--w:29.0%"></i><em style="left:87.0%"></em>
+    <b class="tip">Saldo 2 · Mínimo 6<br>Repor 4 un. · R$ 1.920</b></div>
+  <div class="st-v">2<small>/6</small></div>
+  <div class="st-tag">Crítico</div></div><div class="st-row crit" style="--d:0.06s">
+  <div class="st-n"><b>Headset USB</b><small>P007 · Som & Cia</small></div>
+  <div class="st-bar"><i style="--w:36.2%"></i><em style="left:87.0%"></em>
+    <b class="tip">Saldo 5 · Mínimo 12<br>Repor 7 un. · R$ 910</b></div>
+  <div class="st-v">5<small>/12</small></div>
+  <div class="st-tag">Crítico</div></div><div class="st-row crit" style="--d:0.12s">
+  <div class="st-n"><b>Teclado Mecânico</b><small>P003 · Acessórios BR</small></div>
+  <div class="st-bar"><i style="--w:40.6%"></i><em style="left:87.0%"></em>
+    <b class="tip">Saldo 7 · Mínimo 15<br>Repor 8 un. · R$ 1.440</b></div>
+  <div class="st-v">7<small>/15</small></div>
+  <div class="st-tag">Crítico</div></div><div class="st-row warn" style="--d:0.18s">
+  <div class="st-n"><b>Cadeira Ergo</b><small>P005 · OfficeMix</small></div>
+  <div class="st-bar"><i style="--w:43.5%"></i><em style="left:87.0%"></em>
+    <b class="tip">Saldo 4 · Mínimo 8<br>Repor 4 un. · R$ 3.560</b></div>
+  <div class="st-v">4<small>/8</small></div>
+  <div class="st-tag">Repor</div></div><div class="st-row warn" style="--d:0.24s">
+  <div class="st-n"><b>SSD 1TB</b><small>P009 · TechSul</small></div>
+  <div class="st-bar"><i style="--w:52.2%"></i><em style="left:87.0%"></em>
+    <b class="tip">Saldo 6 · Mínimo 10<br>Repor 4 un. · R$ 1.680</b></div>
+  <div class="st-v">6<small>/10</small></div>
+  <div class="st-tag">Repor</div></div><div class="st-row warn" style="--d:0.30s">
+  <div class="st-n"><b>Mesa regulável</b><small>P010 · OfficeMix</small></div>
+  <div class="st-bar"><i style="--w:65.2%"></i><em style="left:87.0%"></em>
+    <b class="tip">Saldo 3 · Mínimo 4<br>Repor 1 un. · R$ 1.450</b></div>
+  <div class="st-v">3<small>/4</small></div>
+  <div class="st-tag">Repor</div></div><div class="st-row warn" style="--d:0.36s">
+  <div class="st-n"><b>Notebook Pro</b><small>P001 · TechSul</small></div>
+  <div class="st-bar"><i style="--w:69.6%"></i><em style="left:87.0%"></em>
+    <b class="tip">Saldo 8 · Mínimo 10<br>Repor 2 un. · R$ 6.200</b></div>
+  <div class="st-v">8<small>/10</small></div>
+  <div class="st-tag">Repor</div></div><div class="st-row warn" style="--d:0.42s">
+  <div class="st-n"><b>Webcam HD</b><small>P006 · Acessórios BR</small></div>
+  <div class="st-bar"><i style="--w:78.3%"></i><em style="left:87.0%"></em>
+    <b class="tip">Saldo 9 · Mínimo 10<br>Repor 1 un. · R$ 155</b></div>
+  <div class="st-v">9<small>/10</small></div>
+  <div class="st-tag">Repor</div></div><div class="st-row ok" style="--d:0.48s">
+  <div class="st-n"><b>Monitor 24</b><small>P002 · TechSul</small></div>
+  <div class="st-bar"><i style="--w:87.0%"></i><em style="left:43.5%"></em>
+    <b class="tip">Saldo 24 · Mínimo 12<br>Repor 0 un. · R$ 0</b></div>
+  <div class="st-v">24<small>/12</small></div>
+  <div class="st-tag">OK</div></div><div class="st-row ok" style="--d:0.54s">
+  <div class="st-n"><b>Dock USB-C</b><small>P008 · TechSul</small></div>
+  <div class="st-bar"><i style="--w:87.0%"></i><em style="left:43.5%"></em>
+    <b class="tip">Saldo 16 · Mínimo 8<br>Repor 0 un. · R$ 0</b></div>
+  <div class="st-v">16<small>/8</small></div>
+  <div class="st-tag">OK</div></div><div class="st-row ok" style="--d:0.60s">
+  <div class="st-n"><b>Mouse sem fio</b><small>P004 · Acessórios BR</small></div>
+  <div class="st-bar"><i style="--w:87.0%"></i><em style="left:41.4%"></em>
+    <b class="tip">Saldo 42 · Mínimo 20<br>Repor 0 un. · R$ 0</b></div>
+  <div class="st-v">42<small>/20</small></div>
+  <div class="st-tag">OK</div></div><div class="st-row ok" style="--d:0.66s">
+  <div class="st-n"><b>Luminária LED</b><small>P011 · OfficeMix</small></div>
+  <div class="st-bar"><i style="--w:87.0%"></i><em style="left:36.6%"></em>
+    <b class="tip">Saldo 19 · Mínimo 8<br>Repor 0 un. · R$ 0</b></div>
+  <div class="st-v">19<small>/8</small></div>
+  <div class="st-tag">OK</div></div>
+    </div>
+    <div class="card s4" style="--c:#3fa9ff">
+      <h2><span class="dot"></span>Valor em estoque</h2>
+      <div class="sub">Saldo × custo unitário: R$ 65.150</div>
+      <div class="donut-wrap"><div class="donut" style="--g:conic-gradient(#3fa9ff 0.0deg 266.9deg, transparent 266.9deg 267.7deg, #ff4fa3 267.7deg 320.5deg, transparent 320.5deg 321.3deg, #ffb020 321.3deg 359.2deg, transparent 359.2deg 360.0deg)">
+  <div class="donut-h"><b>65,2 mil</b><span>em estoque</span></div></div>
+  <ul class="leg"><li style="--c:#3fa9ff"><i></i>Informática<b>74%</b></li><li style="--c:#ff4fa3"><i></i>Mobiliário<b>15%</b></li><li style="--c:#ffb020"><i></i>Acessórios<b>11%</b></li></ul></div>
+    </div>
+    <div class="card s12" style="--c:#ff4fa3">
+      <h2><span class="dot"></span>Custo para repor até o mínimo</h2>
+      <div class="sub">31 unidades, custo total de R$ 17.315</div>
+      <div class="hb" style="--w:100.0%;--c:#ff4fa3;--d:0.10s">
+  <span class="hb-k">Notebook Pro</span><span class="hb-t"><i></i><b class="tip">2 un. × R$ 3.100</b></span><span class="hb-v">R$ 6.200</span></div>
+<div class="hb" style="--w:57.4%;--c:#ff6b4a;--d:0.18s">
+  <span class="hb-k">Cadeira Ergo</span><span class="hb-t"><i></i><b class="tip">4 un. × R$ 890</b></span><span class="hb-v">R$ 3.560</span></div>
+<div class="hb" style="--w:31.0%;--c:#ffb020;--d:0.26s">
+  <span class="hb-k">Microfone USB</span><span class="hb-t"><i></i><b class="tip">4 un. × R$ 480</b></span><span class="hb-v">R$ 1.920</span></div>
+<div class="hb" style="--w:27.1%;--c:#7c5cff;--d:0.34s">
+  <span class="hb-k">SSD 1TB</span><span class="hb-t"><i></i><b class="tip">4 un. × R$ 420</b></span><span class="hb-v">R$ 1.680</span></div>
+<div class="hb" style="--w:23.4%;--c:#3fa9ff;--d:0.42s">
+  <span class="hb-k">Mesa regulável</span><span class="hb-t"><i></i><b class="tip">1 un. × R$ 1.450</b></span><span class="hb-v">R$ 1.450</span></div>
+<div class="hb" style="--w:23.2%;--c:#19d3c5;--d:0.50s">
+  <span class="hb-k">Teclado Mecânico</span><span class="hb-t"><i></i><b class="tip">8 un. × R$ 180</b></span><span class="hb-v">R$ 1.440</span></div>
+<div class="hb" style="--w:14.7%;--c:#ff4fa3;--d:0.58s">
+  <span class="hb-k">Headset USB</span><span class="hb-t"><i></i><b class="tip">7 un. × R$ 130</b></span><span class="hb-v">R$ 910</span></div>
+<div class="hb" style="--w:2.5%;--c:#7c5cff;--d:0.66s">
+  <span class="hb-k">Webcam HD</span><span class="hb-t"><i></i><b class="tip">1 un. × R$ 155</b></span><span class="hb-v">R$ 155</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ATENDIMENTO ============ -->
+<section class="panel" id="p5">
+  <div class="grid">
+    <div class="card s4" style="--c:#ff4fa3"><h2><span class="dot"></span>Status dos chamados</h2><div class="sub">Jul a set/2026</div><div class="donut-wrap"><div class="donut" style="--g:conic-gradient(#19d3c5 0.0deg 127.2deg, transparent 127.2deg 128.0deg, #ffb020 128.0deg 239.2deg, transparent 239.2deg 240.0deg, #ff4fa3 240.0deg 359.2deg, transparent 359.2deg 360.0deg)">
+  <div class="donut-h"><b>45</b><span>chamados</span></div></div>
+  <ul class="leg"><li style="--c:#19d3c5"><i></i>Resolvido<b>36%</b></li><li style="--c:#ffb020"><i></i>Em andamento<b>31%</b></li><li style="--c:#ff4fa3"><i></i>Pendente<b>33%</b></li></ul></div></div>
+    <div class="card s4" style="--c:#ffb020">
+      <h2><span class="dot"></span>Satisfação média</h2><div class="sub">38 chamados avaliados · 7 sem nota</div>
+      <div class="gauge"><div class="ring" style="--p:62.1"><b>3,11</b><span>de 5 ★</span></div></div>
+    </div>
+    <div class="card s4" style="--c:#19d3c5"><h2><span class="dot"></span>Distribuição das notas</h2><div class="sub">Notas muito divididas entre 1 e 5</div><div class="stars"><div class="star-col" style="--h:90%;--d:0.08s;--c:#ff4fa3"><div class="sc-bar"><i></i><b class="tip">9 avaliações</b></div><span>★</span><small>9</small></div><div class="star-col" style="--h:60%;--d:0.16s;--c:#ff6b4a"><div class="sc-bar"><i></i><b class="tip">6 avaliações</b></div><span>★★</span><small>6</small></div><div class="star-col" style="--h:50%;--d:0.24s;--c:#ffb020"><div class="sc-bar"><i></i><b class="tip">5 avaliações</b></div><span>★★★</span><small>5</small></div><div class="star-col" style="--h:80%;--d:0.32s;--c:#3fa9ff"><div class="sc-bar"><i></i><b class="tip">8 avaliações</b></div><span>★★★★</span><small>8</small></div><div class="star-col" style="--h:100%;--d:0.4s;--c:#19d3c5"><div class="sc-bar"><i></i><b class="tip">10 avaliações</b></div><span>★★★★★</span><small>10</small></div></div></div>
+    <div class="card s4" style="--c:#3fa9ff"><h2><span class="dot"></span>Satisfação por canal</h2><div class="sub">Média de 1 a 5</div><div class="hb" style="--w:67.5%;--c:#ffb020;--d:0.10s">
+  <span class="hb-k">WhatsApp</span><span class="hb-t"><i></i><b class="tip">8 notas · média 3,38</b></span><span class="hb-v">3,38 ★</span></div><div class="hb" style="--w:66.7%;--c:#ffb020;--d:0.18s">
+  <span class="hb-k">Telefone</span><span class="hb-t"><i></i><b class="tip">9 notas · média 3,33</b></span><span class="hb-v">3,33 ★</span></div><div class="hb" style="--w:66.2%;--c:#ffb020;--d:0.26s">
+  <span class="hb-k">E-mail</span><span class="hb-t"><i></i><b class="tip">13 notas · média 3,31</b></span><span class="hb-v">3,31 ★</span></div><div class="hb" style="--w:45.0%;--c:#ff4fa3;--d:0.34s">
+  <span class="hb-k">Chat</span><span class="hb-t"><i></i><b class="tip">8 notas · média 2,25</b></span><span class="hb-v">2,25 ★</span></div></div>
+    <div class="card s4" style="--c:#7c5cff"><h2><span class="dot"></span>Satisfação por assunto</h2><div class="sub">Média de 1 a 5</div><div class="hb" style="--w:70.0%;--c:#19d3c5;--d:0.10s">
+  <span class="hb-k">Dúvida técnica</span><span class="hb-t"><i></i><b class="tip">6 notas · média 3,50</b></span><span class="hb-v">3,50 ★</span></div><div class="hb" style="--w:70.0%;--c:#19d3c5;--d:0.18s">
+  <span class="hb-k">Troca</span><span class="hb-t"><i></i><b class="tip">6 notas · média 3,50</b></span><span class="hb-v">3,50 ★</span></div><div class="hb" style="--w:63.6%;--c:#ffb020;--d:0.26s">
+  <span class="hb-k">Acesso</span><span class="hb-t"><i></i><b class="tip">11 notas · média 3,18</b></span><span class="hb-v">3,18 ★</span></div><div class="hb" style="--w:62.2%;--c:#ffb020;--d:0.34s">
+  <span class="hb-k">Pagamento</span><span class="hb-t"><i></i><b class="tip">9 notas · média 3,11</b></span><span class="hb-v">3,11 ★</span></div><div class="hb" style="--w:43.3%;--c:#ff4fa3;--d:0.42s">
+  <span class="hb-k">Entrega</span><span class="hb-t"><i></i><b class="tip">6 notas · média 2,17</b></span><span class="hb-v">2,17 ★</span></div></div>
+    <div class="card s4" style="--c:#ff6b4a"><h2><span class="dot"></span>Satisfação por responsável</h2><div class="sub">Média de 1 a 5</div><div class="hb" style="--w:80.0%;--c:#19d3c5;--d:0.10s">
+  <span class="hb-k">Rui</span><span class="hb-t"><i></i><b class="tip">6 notas · média 4,00</b></span><span class="hb-v">4,00 ★</span></div><div class="hb" style="--w:72.5%;--c:#19d3c5;--d:0.18s">
+  <span class="hb-k">Marina</span><span class="hb-t"><i></i><b class="tip">8 notas · média 3,62</b></span><span class="hb-v">3,62 ★</span></div><div class="hb" style="--w:68.6%;--c:#ffb020;--d:0.26s">
+  <span class="hb-k">Ana</span><span class="hb-t"><i></i><b class="tip">7 notas · média 3,43</b></span><span class="hb-v">3,43 ★</span></div><div class="hb" style="--w:52.7%;--c:#ff4fa3;--d:0.34s">
+  <span class="hb-k">Lia</span><span class="hb-t"><i></i><b class="tip">11 notas · média 2,64</b></span><span class="hb-v">2,64 ★</span></div><div class="hb" style="--w:40.0%;--c:#ff4fa3;--d:0.42s">
+  <span class="hb-k">Carlos</span><span class="hb-t"><i></i><b class="tip">6 notas · média 2,00</b></span><span class="hb-v">2,00 ★</span></div></div>
+  </div>
+</section>
+
+<!-- ============ QUALIDADE ============ -->
+<section class="panel" id="p6">
+  <div class="card s12" style="--c:#ffb020">
+    <h2><span class="dot"></span>Ajustes feitos antes de calcular o painel</h2>
+    <div class="sub">Problemas encontrados na pasta e como foram tratados. Clique para abrir.</div>
+    <details style="--c:#ff4fa3" open><summary><span class="ic">🔁</span>Venda duplicada (VD006)<span class="tag">VENDAS</span></summary>
+      <div class="bd">A venda <code>VD006</code> aparece nas linhas 10 e 26 com os mesmos dados. Ela foi contada só uma vez, e a base ficou com 59 negócios únicos.</div></details>
+    <details style="--c:#7c5cff"><summary><span class="ic">🔤</span>Grafias diferentes de vendedor e região<span class="tag">VENDAS</span></summary>
+      <div class="bd">O nome "lia" aparece em minúsculo (VD011 e VD028), há <code>"sudeste "</code> com espaço no fim (VD008) e as regiões estão em minúsculo, enquanto a aba METAS usa iniciais maiúsculas. Os textos foram padronizados com o equivalente a <code>=PRI.MAIÚSCULA(ARRUMAR(C5))</code>.</div></details>
+    <details style="--c:#ffb020"><summary><span class="ic">💸</span>Comissão calculada também sobre vendas perdidas<span class="tag">VENDAS</span></summary>
+      <div class="bd">A fórmula <code>=G5*H5*3%</code> paga comissão em qualquer status. Somando a coluna J, a comissão dá R$ 6.952,50. Considerando só as vendas fechadas, o valor correto é R$ 4.499,70. Uma fórmula sugerida é <code>=SE(I5="Fechado";G5*H5*3%;0)</code>.</div></details>
+    <details style="--c:#19d3c5"><summary><span class="ic">🗺️</span>Vendedor vende fora da região da meta<span class="tag">METAS</span></summary>
+      <div class="bd">Em METAS, cada vendedor tem uma região fixa (Lia no Norte, Carlos no Nordeste e assim por diante), mas em VENDAS todos vendem em várias regiões. Por isso o painel compara meta e realizado <b>por vendedor</b>, usando o equivalente a <code>=SOMASES(Vendas;Vendedor;B5;Mês;A5;Status;"Fechado")</code>. Comparar por região levaria a conclusões erradas.</div></details>
+    <details style="--c:#3fa9ff"><summary><span class="ic">⭐</span>Chamados sem nota de satisfação<span class="tag">ATENDIMENTO</span></summary>
+      <div class="bd">7 dos 45 chamados estão sem nota (por exemplo, AT007, AT013 e AT023). A média de 3,11 considera apenas os 38 chamados avaliados, como faz <code>=MÉDIA(H5:H49)</code>, que ignora células vazias.</div></details>
+    <details style="--c:#ff6b4a"><summary><span class="ic">📑</span>Aba DESAFIOS não existe<span class="tag">LEIA-ME</span></summary>
+      <div class="bd">A aba LEIA-ME cita uma aba "DESAFIOS", mas ela não está nesta pasta. As abas existentes são LEIA-ME, VENDAS, METAS, ESTOQUE, ATENDIMENTO, ANÁLISE e DASHBOARD. As abas ANÁLISE e DASHBOARD estão vazias, prontas para a atividade.</div></details>
+  </div>
+</section>
+
+<footer>Painel feito só com HTML e CSS · Horizonte Comercial (empresa fictícia) · fonte: Laboratorio_Excel_IA_Atividades</footer>
+</div>
+</body>
+</html>
